@@ -7,7 +7,7 @@ Documentarea soluțiilor mele pentru provocări de tip Capture The Flag. Fiecare
 ## 📊 Statistici
 
 ![TryHackMe](https://github.com/ilinca-har/ctf-writeups/blob/e959c2640f6f8c11003e195bd5c6ac93b627fc93/ilinca.h_TrHeckMeProfile.png)
-
+![HackTheBox](https://github.com/ilinca-har/ctf-writeups/blob/5f397078b515d43c97bd25328f0b3b3623283c5a/ilinca.h_HackTheBoxProfile.png)
 | Platformă | Provocări rezolvate | Nivel |
 |-----------|--------------------|----|
 | TryHackMe | 0 | Beginner |
