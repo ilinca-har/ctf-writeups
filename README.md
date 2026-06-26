@@ -6,7 +6,7 @@ Documentarea soluțiilor mele pentru provocări de tip Capture The Flag. Fiecare
 
 ## 📊 Statistici
 
-![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/USERNAME.png)
+![TryHackMe](https://github.com/ilinca-har/ctf-writeups/blob/e959c2640f6f8c11003e195bd5c6ac93b627fc93/ilinca.h_TrHeckMeProfile.png)
 
 | Platformă | Provocări rezolvate | Nivel |
 |-----------|--------------------|----|
